@@ -1,4 +1,3 @@
-//Program to demonstrate  break statement
 package com.tnsif.daytwo;
 import java.util.*;
 public class BreakDemo {
@@ -15,5 +14,6 @@ public class BreakDemo {
 		for(int i=1;i<=10;i++) {
 			System.out.println(i+" * "+val+" = "+i*val);
 		}
+		scan.close();
 	}
 }
